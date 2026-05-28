@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Домашняя кондитерская - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="assets/img/logo.jpg" alt="Логотип" class="logo">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="cakes.html">Готовые торты</a></li>
+                <li><a href="filling.html">Начинка</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="index.html#feedback">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="content">
+            <h1>ДОМАШНЯЯ КОНДИТЕРСКАЯ</h1>
+            <h2>СДЕЛАНО С ЛЮБОВЬЮ...</h2>
+        </div>
+    </section>
+
+    <section class="advantages">
+        <div class="content">
+            <div class="advantage">
+                <img src="assets/img/icons/icon-1.jpg" alt="Натуральные продукты">
+                <p>Только<br> натуральные продукты</p>
+            </div>
+            <div class="advantage">
+                <img src="assets/img/icons/icon-2.jpg" alt="Без консервантов">
+                <p>Без консервантов,<br> срок хранения 48 часов</p>
+            </div>
+            <div class="advantage">
+                <img src="assets/img/icons/icon-3.jpg" alt="Индивидуальный дизайн">
+                <p>Индивидуальный дизайн</p>
+            </div>
+            <div class="advantage">
+                <img src="assets/img/icons/icon-4.jpg" alt="Разнообразие вкусов">
+                <p>Разнообразие<br> вкусов в одном торте</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="select">
+        <div class="content">
+            <h2>А ЧЕГО ЖЕЛАЕТЕ ВЫ?</h2>
+            <div class="select_cakes">
+                <div class="select_cake">
+                    <img src="assets/img/select-cake-1.jpg" alt="Выбрать готовый торт">
+                    <a href="cakes.html">ВЫБРАТЬ ГОТОВЫЙ</a>
+                </div>
+                <div class="select_cake">
+                    <img src="assets/img/select-cake-2.jpg" alt="Заказать свой торт">
+                    <a href="index.html#feedback">ЗАКАЗАТЬ СВОЙ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="content">
+            <p>Меня зовут Арина - я профессиональный кондитер и хозяйка Моей Сладости.</p>
+            <p>Мой девиз - честная и открытая работа, индивидуальный подход.</p>
+            <p>В моих тортиках только натуральные ингредиенты и качественные продукты.</p>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="content">
+            <div class="review">
+                <img src="assets/img/reviews/review-1.jpg" alt="Отзыв 1">
+                <div class="review__text">
+                    <blockquote>Внимательное отношение к клиенту, вкуснющий торт и некусачие цены! Огромное спасибо за удовольствие! Арине творческих успехов!</blockquote>
+                </div>
+            </div>
+            <div class="review">
+                <img src="assets/img/reviews/review-2.jpg" alt="Отзыв 2">
+                <div class="review__text">
+                    <blockquote>Торт натуральный, выполнен искусно, и подложка лишь подчеркнула торжественное лакомство! Спасибо и успехов вашему бизнесу!</blockquote>
+                </div>
+            </div>
+            <div class="review">
+                <img src="assets/img/reviews/review-3.jpg" alt="Отзыв 3">
+                <div class="review__text">
+                    <blockquote>Изысканный вкус тортиков не оставил равнодушным ни одного сотрудника нашего Холдинга! Огромное спасибо за настроение, сладкую жизнь и превосходный вкус и дизайн Ваших тортов!</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feedback" id="feedback">
+        <div class="content">
+            <form action="answer.html" method="get">
+                <div class="form__contact">
+                    <h2>ГОТОВ К ЗАКАЗУ ИЛИ НЕ МОЖЕШЬ ОПРЕДЕЛИТЬСЯ?</h2>
+                    <input type="text" name="name" placeholder="Ваше имя" required minlength="2" pattern="[А-Яа-яЁёA-Za-z\s]+" title="Только буквы, минимум 2 символа">
+                    <input type="tel" name="tel-number" placeholder="Номер телефона (11 цифр)" required minlength="11" maxlength="11" pattern="[0-9]{11}" title="Введите 11 цифр, например 89041234567">
+                </div>
+                <div class="form__download">
+                    <h2>ЕСТЬ ФОТО ПРИМЕРА?</h2>
+                    <label for="download">ЗАГРУЖАЙ ЗДЕСЬ</label>
+                    <input type="file" id="download" name="download" accept=".png, .jpg, .jpeg">
+                </div>
+                <div class="form__submit">
+                    <input type="checkbox" name="personal" id="personal" required>
+                    <label for="personal">Я СОГЛАСЕН НА ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ</label>
+                    <button type="submit">Пообщаться</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="map">
+        <div class="content">
+            <h2>Мы на карте</h2>
+            <h2>г. Москва, ул. Миусская площадь 9/11</h2>
+            <div style="position:relative; overflow:hidden; width:70%; padding-bottom:56.25%;">
+                <iframe src="https://yandex.ru/map-widget/v1/org/lao_cake/64819766664/?ll=37.596462%2C55.778669&z=16" 
+                        style="position:absolute; top:0; left:0; width:100%; height:100%;" 
+                        frameborder="0" 
+                        allowfullscreen="true">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="content">
+            <div class="footer__main">
+                <div class="footer__info">
+                    Домашняя кондитерская<br />"Моя Сладость" ИП Андреева Е.И. Все права защищены
+                </div>
+                <div class="footer__social">
+                    <p>Мы в социальных сетях</p>
+                    <a href="http://vk.com"><img src="assets/img/icons/icon-5.png" alt="ВКонтакте"></a>
+                    <a href="http://instagram.com"><img src="assets/img/icons/icon-6.jpg" alt="Instagram"></a>
+                </div>
+                <div class="footer__menu">
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="cakes.html">Готовые торты</a></li>
+                            <li><a href="filling.html">Начинка</a></li>
+                            <li><a href="delivery.html">Доставка</a></li>
+                            <li><a href="index.html#feedback">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
